@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/uniapi-connector-banner.svg" alt="uniapi-connector" width="100%" />
+</p>
+
 # uniapi-connector
 
 uniapi-connector is a multi-network messaging connector for building a unified social inbox.
