@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/uniapi-connector-banner.svg" alt="uniapi-connector" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="uniapi-connector" width="100%" />
 </p>
 
 # uniapi-connector
